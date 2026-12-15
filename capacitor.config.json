@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.glucoselog",
+  "appName": "Glucose Log",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
